@@ -1,0 +1,6 @@
+Technologies Used
+Python
+TensorFlow
+Keras
+Matplotlib
+NumPy
